@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <TextView
+        android:id="@+id/txt1"
+        android:text="@string/Text1"
+        android:textSize="@dimen/texSiz"
+        android:textColor="@color/Olive"
+        android:backgroundTint="@color/white"
+        android:layout_margin="@dimen/marg"
+        android:padding="@dimen/padd"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="2"/>
+    <TextView
+        android:id="@+id/txt2"
+        android:text="@string/Text2"
+        android:textSize="@dimen/texSiz"
+        android:textColor="@color/Olive"
+        android:layout_margin="@dimen/marg"
+        android:padding="@dimen/padd"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="2"/>
+    <Button
+        android:id="@+id/btn1"
+        android:text="@string/But1"
+        android:textSize="@dimen/texSiz"
+        android:textColor="@color/Olive"
+        android:backgroundTint="@color/Salmon"
+        android:layout_margin="@dimen/marg"
+        android:padding="@dimen/padd"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+    <Button
+        android:id="@+id/btn2"
+        android:text="@string/But2"
+        android:textSize="@dimen/texSiz"
+        android:textColor="@color/Olive"
+        android:backgroundTint="@color/Salmon"
+        android:layout_margin="@dimen/marg"
+        android:padding="@dimen/padd"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+</LinearLayout>

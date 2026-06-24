@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="names_colors">
+        <item>Красный</item>
+        <item>Желто-красный</item>
+        <item>Желтый</item>
+        <item>Желто-голубой</item>
+        <item>Голубой</item>
+        <item>Темно-голубой</item>
+        <item>Темно-голубо-светло-красный</item>
+        <item>Светло-красный</item>
+    </string-array>
+
+    <array name="colors">
+        <item>#ED9F9F</item>
+        <item>#EDC69F</item>
+        <item>#EDE59F</item>
+        <item>#C3ED9F</item>
+        <item>#9FEDE5</item>
+        <item>#9FABED</item>
+        <item>#A862DE</item>
+        <item>#E99FED</item>
+    </array>
+
+    <!--<integer-array name="colors">
+        <item>#ED9F9F</item>
+        <item>#EDC69F</item>
+        <item>#EDE59F</item>
+        <item>#C3ED9F</item>
+        <item>#9FEDE5</item>
+        <item>#9FABED</item>
+        <item>#A862DE</item>
+        <item>#E99FED</item>
+    </integer-array>
+
+
+
+    <string-array name="names_colors">
+        <item>Красный</item>
+        <item>Желто-красный</item>
+        <item>Желтый</item>
+        <item>Желто-голубой</item>
+        <item>Голубой</item>
+        <item>Темно-голубой</item>
+        <item>Темно-голубо-светло-красный</item>
+        <item>Светло-красный</item>
+    </string-array>-->
+</resources>

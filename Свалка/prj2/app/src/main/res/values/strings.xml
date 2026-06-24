@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">prj2</string>
+    <string name="Text1">Текстовое поле раз</string>
+    <string name="Text2">Текстовое поле два</string>
+    <string name="But1">Добавить</string>
+    <string name="But2">Копировать</string>
+</resources>

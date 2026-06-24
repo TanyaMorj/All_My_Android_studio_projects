@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">prj9</string>
+    <string name="txt_int">Введите число</string>
+    <string name="txt_str">Введите строку</string>
+    <string name="prfrs">Настройка</string>
+    <string name="int_el">intgr</string>
+    <string name="strr_1">strng1</string>
+    <string name="strr_2">strng2</string>
+
+</resources>

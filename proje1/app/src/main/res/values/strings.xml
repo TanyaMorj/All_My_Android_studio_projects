@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Project1</string>
+    <string name="btn1">Кнопа один</string>
+    <string name="btn2">Кнопа два</string>
+    <string name="btn3">Кнопа три</string>
+    <string name="btn4">Кнопа четыре</string>
+    <string name="afterClk">нет кноп</string>
+</resources>

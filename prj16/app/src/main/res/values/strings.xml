@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">prj15</string>
+    <string name="new_color">Установить цвет</string>
+    <string name="back">Вернуться</string>
+
+    <!-- кнопки -->
+    <string name="v1">Всплывашка 1</string>
+    <string name="v2">Всплывашка 2</string>
+    <string name="v3">Всплывашка 3</string>
+    <string name="v4">Всплывашка 4</string>
+    <string name="v5">Всплывашка 5</string>
+    <string name="v6">Всплывашка 6</string>
+
+    <!-- текста -->
+    <string name="brn">Подгоревший</string>
+    <string name="l_brn">Поджарившийся</string>
+
+    <string name="tst">тостовый</string>
+    <string name="brd">хлебушек</string>
+</resources>

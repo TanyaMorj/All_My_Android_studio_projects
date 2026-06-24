@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">prj7</string>
+    <string name="open_act">Открыть пассивность</string>
+    <string name="add1">добавить в список 1</string>
+    <string name="add2">Добавить в список 2</string>
+    <string name="bc">Вернуться</string>
+</resources>

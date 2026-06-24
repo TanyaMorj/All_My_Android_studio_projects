@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">prj15</string>
+    <string name="new_color">Установить цвет</string>
+    <string name="back">Вернуться</string>
+
+    <string name="prfrs">Settings</string>
+    <string name="int_el">intgr</string>
+
+    <string name="addd">Добавить</string>
+</resources>

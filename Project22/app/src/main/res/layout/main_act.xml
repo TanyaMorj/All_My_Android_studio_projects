@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/text1"
+    android:layout_width="match_parent"
+    android:layout_height="0dp"
+        android:text="@string/Text1"
+        android:textColor="@color/black"
+    android:layout_weight="2"/>
+    <TextView
+        android:id="@+id/text2"
+    android:layout_width="match_parent"
+    android:layout_height="0dp"
+        android:text="@string/Text2"
+        android:textColor="@color/black"
+    android:layout_weight="2"/>
+
+
+    <Button android:id="@+id/btn1"
+        android:text="@string/btn1"
+        android:textSize="@dimen/texSiz"
+        android:textColor="@color/Olive"
+        android:backgroundTint="@color/Salmon"
+        android:layout_margin="@dimen/marg"
+        android:onClick="onAdd"
+        android:padding="@dimen/padd"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <Button android:id="@+id/btn2"
+        android:text="@string/btn2"
+        android:textSize="@dimen/texSiz"
+        android:textColor="@color/Olive"
+        android:onClick="onCopy"
+        android:backgroundTint="@color/Salmon"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/marg"
+        android:padding="@dimen/padd" />
+
+</LinearLayout>

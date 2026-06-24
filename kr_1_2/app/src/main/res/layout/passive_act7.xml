@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <ListView android:id="@+id/list1"
+        android:layout_width="0dp"
+        app:layout_constraintWidth_percent="0.3"
+        android:layout_height="300dp"
+        app:layout_constraintTop_toTopOf="parent"
+        android:layout_marginTop="?attr/actionBarSize"
+        app:layout_constraintStart_toStartOf="parent"
+
+        />
+
+    <ListView android:id="@+id/list2"
+        android:layout_width="0dp"
+        app:layout_constraintWidth_percent="0.3"
+        android:layout_height="300dp"
+        app:layout_constraintTop_toTopOf="parent"
+        android:layout_marginTop="?attr/actionBarSize"
+        app:layout_constraintLeft_toRightOf="@id/list1"
+
+        />
+
+    <ListView android:id="@+id/list3"
+        android:layout_width="0dp"
+        app:layout_constraintWidth_percent="0.3"
+        android:layout_height="300dp"
+        app:layout_constraintTop_toTopOf="parent"
+        android:layout_marginTop="?attr/actionBarSize"
+        app:layout_constraintLeft_toRightOf="@id/list2"
+
+        />
+
+    <EditText android:id="@+id/text1"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        app:layout_constraintTop_toBottomOf="@id/list1"
+        android:text="text"
+        android:textColor="@color/txt"
+        android:background="@color/txt_fn"
+        android:textSize="@dimen/texSiz"/>
+
+    <Button
+        android:id="@+id/btn1"
+        android:layout_width="0dp"
+        app:layout_constraintWidth_percent="0.5"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/Btn_fn"
+        android:onClick="add_l1"
+        android:padding="@dimen/padd"
+        android:text="@string/add1"
+        android:textColor="@color/txt"
+        android:textSize="@dimen/texSiz_mini"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/text1"/>
+
+    <Button
+        android:id="@+id/btn2"
+        android:layout_width="0dp"
+        app:layout_constraintWidth_percent="0.5"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/Btn_fn"
+        android:onClick="add_l2"
+        android:padding="@dimen/padd"
+        android:text="@string/add2"
+        android:textColor="@color/txt"
+        android:textSize="@dimen/texSiz_mini"
+        app:layout_constraintLeft_toRightOf="@id/btn1"
+        app:layout_constraintTop_toBottomOf="@id/text1"
+        />
+
+    <Button
+        android:id="@+id/btn3"
+        android:layout_width="0dp"
+        app:layout_constraintWidth_percent="0.5"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/Btn_fn"
+        android:onClick="add_l3"
+        android:padding="@dimen/padd"
+        android:text="Добавить в список 3"
+        android:textColor="@color/txt"
+        android:textSize="@dimen/texSiz_mini"
+        app:layout_constraintLeft_toRightOf="@id/btn1"
+        app:layout_constraintTop_toBottomOf="@id/btn2"
+        />
+
+    <Button
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/btn1"
+        app:layout_constraintEnd_toStartOf="@id/btn2"
+        android:backgroundTint="@color/Btn_fn"
+        android:onClick="back_clk"
+        android:padding="@dimen/padd"
+        android:text="@string/bc"
+        android:textColor="@color/txt"
+        android:textSize="@dimen/texSiz_mini"/>
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

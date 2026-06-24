@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+             android:orientation="vertical"
+             android:layout_width="match_parent"
+             android:layout_height="match_parent">
+    <ImageView
+        android:id="@+id/img1"
+        android:layout_width="300dp"
+        android:layout_height="300dp"
+        android:layout_margin="@dimen/marg"
+        android:src="@drawable/tast"
+        />
+
+    <TextView
+        android:id="@+id/txt1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/brn"
+        android:textSize="@dimen/texSiz"
+        android:background="@color/brn_fn"
+        android:textColor="@color/brn_t"
+        />
+
+    <TextView
+        android:id="@+id/txt2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/l_brn"
+        android:textSize="@dimen/texSiz"
+        android:background="@color/l_brn_fn"
+        android:textColor="@color/l_brn_tx"
+        />
+</LinearLayout>

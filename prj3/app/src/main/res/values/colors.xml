@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <!--  первая бюольшая кнопка  -->
+    <color name="BBack1">#FFFF00</color>
+    <color name="BText1">#556B2F</color>
+    <!--  вторая большая кнопка  -->
+    <color name="BBack2">#FFDAB9</color>
+    <color name="BText2">#000080</color>
+    <!--  третья большая кнопка  -->
+    <color name="BBack3">#4B0082</color>
+    <color name="BText3">#FFE4B5</color>
+    <!--  мини кнопки  -->
+    <color name="SBack1">#FFDEAD</color>
+    <color name="SBack2">#98FB98</color>
+    <color name="SBack3">#E6E6FA</color>
+    <color name="SText">#000080</color>
+</resources>

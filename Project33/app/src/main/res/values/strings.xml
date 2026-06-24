@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Project33</string>
+    <string name="text1">Текст 1</string>
+    <string name="text2">Текст 2</string>
+
+    <string name="Bbtn1">Большая кнопка</string>
+    <string name="Bbtn2">Длинная кнопка</string>
+
+    <string name="Sbtn1">Маленькая кнопка</string>
+    <string name="Sbtn2">Мини кнопка</string>
+    <string name="Sbtn3">Крошка кнопка</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="marg">19dp</dimen>
+    <dimen name="padd">18dp</dimen>
+    <dimen name="texSiz">16sp</dimen>
+</resources>

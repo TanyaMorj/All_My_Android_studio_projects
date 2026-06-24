@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- кнопочки -->
+    <color name="Btn_fn">#FAF0E6</color>
+    <color name="gray">#949393</color>
+
+    <!-- универсально для всех текстов -->
+    <color name="txt">#000000</color>
+    <color name="test">#A862DE</color>
+
+    <!--  список  -->
+    <color name="Fon_list">#EFAF8C</color>
+    <color name="Test_list">#191970</color>
+    <!--  Текстовое поле   -->
+    <color name="Text_Fon">#FFE4E1</color>
+    <color name="Text_text">#2F4F4F</color>
+    <!--  Кнопочки  -->
+    <color name="Button_Fon">#FFE4B5</color>
+    <color name="Button_text">#2F4F4F</color>
+    <!-- выделение -->
+    <color name="Selest_fon">#00FFFF</color>
+    <color name="Select_text">#000080</color>
+    
+    <!-- тостики -->
+    <color name="brn_fn">#8B4513</color>
+    <color name="brn_t">#FFF8DC</color>
+
+    <color name="l_brn_fn">#F4A460</color>
+    <color name="l_brn_tx">#000000</color>
+
+
+    <color name="sv_fn">#FFDAB9</color>
+    <color name="sv_t">#5F2503</color>
+
+    <color name="l_sv_fn">#808000</color>
+    <color name="l_sv_tx">#E0FFFF</color>
+</resources>

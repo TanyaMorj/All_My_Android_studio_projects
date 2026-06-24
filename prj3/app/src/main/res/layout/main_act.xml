@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:id="@+id/layt">
+
+    <!-- вот сиди и меняй это, идиотина -->
+    <TextView android:id="@+id/text1"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:textSize="@dimen/texSiz"
+        android:textAlignment="center"
+        android:text="@string/text1"
+        android:textColor="@color/black"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <TextView android:id="@+id/text2"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:textSize="@dimen/texSiz"
+        android:textAlignment="center"
+        android:text="@string/text2"
+        android:textColor="@color/black"
+        app:layout_constraintTop_toBottomOf="@id/text1" />
+
+    <Button android:id="@+id/btn1"
+        android:text="@string/Bbtn1"
+        android:textSize="@dimen/texSiz"
+        android:textColor="@color/BText1"
+        android:backgroundTint="@color/BBack1"
+        android:layout_margin="@dimen/marg"
+        android:onClick="LargeClick_1"
+        android:padding="@dimen/padd"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/text2"/>
+
+    <Button android:id="@+id/btn2"
+        android:text="@string/Bbtn2"
+        android:textSize="@dimen/texSiz"
+        android:textColor="@color/BText2"
+        android:onClick="LargeClick_2"
+        android:backgroundTint="@color/BBack2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/marg"
+        android:padding="@dimen/padd"
+        app:layout_constraintTop_toBottomOf="@id/btn1"/>
+
+    <Button android:id="@+id/btn3"
+        android:text="@string/Bbtn3"
+        android:textSize="@dimen/texSiz"
+        android:textColor="@color/BText3"
+        android:onClick="LargeClick_3"
+        android:backgroundTint="@color/BBack3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/marg"
+        android:padding="@dimen/padd"
+        app:layout_constraintTop_toBottomOf="@id/btn2"/>
+
+    <Button
+        android:id="@+id/btn4"
+        android:layout_width="0dp"
+        app:layout_constraintWidth_percent="0.3"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/marg"
+        android:backgroundTint="@color/SBack1"
+        android:onClick="MiniClick_1"
+        android:padding="@dimen/padd"
+        android:text="@string/Sbtn1"
+        android:textColor="@color/SText"
+        android:textSize="@dimen/texSiz_mini"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/btn3"/>
+
+    <Button
+        android:id="@+id/btn5"
+        android:layout_width="0dp"
+        app:layout_constraintWidth_percent="0.3"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/marg"
+        android:backgroundTint="@color/SBack2"
+        android:onClick="MiniClick_2"
+        android:padding="@dimen/padd"
+        android:text="@string/Sbtn2"
+        android:textColor="@color/SText"
+        android:textSize="@dimen/texSiz_mini"
+        app:layout_constraintLeft_toRightOf="@id/btn4"
+        app:layout_constraintTop_toBottomOf="@id/btn3"
+        />
+
+    <Button
+       android:id="@+id/btn6"
+       android:layout_width="0dp"
+        app:layout_constraintWidth_percent="0.3"
+       android:layout_height="wrap_content"
+       android:layout_margin="@dimen/marg"
+       android:backgroundTint="@color/SBack3"
+       android:onClick="MiniClick_3"
+       android:padding="@dimen/padd"
+       android:text="@string/Sbtn3"
+       android:textColor="@color/SText"
+       android:textSize="@dimen/texSiz_mini"
+        app:layout_constraintLeft_toRightOf="@id/btn5"
+        app:layout_constraintTop_toBottomOf="@id/btn3"
+    />
+
+
+
+    <!--
+
+
+
+
+
+     -->
+    <!--app:layout_constraintTop_toBottomOf="@id/btn2"
+    app:layout_constraintWidth_percent="0.5" -->
+</androidx.constraintlayout.widget.ConstraintLayout>

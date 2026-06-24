@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">prj5</string>
+    <string name="Add_Button">Добавить</string>
+    <string name="Del_Button">Удалить</string>
+    <string name="Edit_Button">Изменить</string>
+    <string name="Clear_Button">Очистить</string>
+
+    <string name="open_act">Открыть пассивность</string>
+    <string name="add1">добавить в список 1</string>
+    <string name="add2">Добавить в список 2</string>
+    <string name="bc">Вернуться</string>
+</resources>

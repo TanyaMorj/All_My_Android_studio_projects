@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="names_colors">
+        <item>красный</item>
+        <item>бисквитный</item>
+        <item>красный</item>
+        <item>бисквитный</item>
+        <item>красный</item>
+        <item>бисквитный</item>
+        <item>красный</item>
+        <item>бисквитный</item>
+        <item>красный</item>
+        <item>бисквитный</item>
+        <item>красный</item>
+        <item>бисквитный</item>
+    </string-array>
+
+    <array name="colors_codes">
+        <item>#FFE4C4</item>
+        <item>#F08080</item>
+        <item>#FFE4C4</item>
+        <item>#F08080</item>
+        <item>#FFE4C4</item>
+        <item>#F08080</item>
+        <item>#FFE4C4</item>
+        <item>#F08080</item>
+        <item>#FFE4C4</item>
+        <item>#F08080</item>
+        <item>#FFE4C4</item>
+        <item>#F08080</item>
+    </array>
+
+</resources>
